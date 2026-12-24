@@ -118,3 +118,27 @@ Inline Object Types allow us to define an object's properties and their data typ
 - Property values must match their declared data types.
 
 */
+
+// TypeAlias 
+
+// Type Alias is a way to create a new name for a type in TypeScript. 
+// It allows you to define a custom type that can be reused throughout your code. 
+// Type aliases can represent primitive types, union types, intersection types, tuples, and more.
+
+type employee = {
+    name: string;
+    age: number;
+    department: string;
+};
+
+const emp1:employee = {
+    name: "Rahul",
+    age: 25,
+    department: "Testing"
+};
+
+const emp2:employee = {
+    name: "John",
+    age: 30,
+    department: "Development"
+};
